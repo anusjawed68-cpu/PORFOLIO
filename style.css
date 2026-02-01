@@ -1,0 +1,238 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+.navbar{
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: rgba(0, 0,0, 0.75);
+    z-index: 1000;
+    height: 60px;
+}
+
+.nav-contianer{
+    width: 90%;
+    margin: auto;
+    padding: 14px 0px;
+    line-height: 14px;
+}
+
+.logo{
+    display: inline-block;
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffd369;
+}
+.nav-links{
+    display: inline-block;
+    text-align: right;
+    width: 90%;
+        vertical-align: middle;
+
+}
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+    margin-left: 18px;
+    padding: 10px;
+}
+.nav-links a:hover{
+    background-color: #ffd369;
+    border-radius: 10px;
+    padding: 10px;
+}
+.hero{
+    height: 100vh;
+    background-image: url('https://img.freepik.com/free-vector/paper-style-dynamic-lines-background_23-2149008629.jpg?semt=ais_hybrid&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+.overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0,0, 0.5);
+}
+.inner-hero{
+    position: relative;
+    margin: auto;
+    top: 35%;
+    width: 85%;
+    
+}
+.hero-left{
+    display: inline-block;
+    width: 40%;
+    vertical-align: middle;
+    text-align: center;
+}
+.hero-left img{
+    width: 260px;
+    height: 260px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #ffd369;
+    box-shadow: 4px 4px 10px #ffd369;
+}
+.hero-right{
+    position: relative;
+    display: inline-block;
+    width: 55%;
+    vertical-align: middle;
+    padding-left: 40px;
+    color: #d6d6d6;
+}
+.hero-right h1{
+    font-size: 48px;
+    margin-bottom: 6px;
+}
+
+.hero-right h2{
+    font-size: 22px;
+    margin-bottom: 16px;
+    color: #ffd369;
+}
+
+.hero-right p{
+    font-size: 16px;
+    max-width: 520px;
+    line-height: 1.8;
+    opacity: 0.8;
+}
+.services{
+    padding-top: 120px;
+    padding-left: 18%;
+    padding-bottom: 40px;
+    padding-right: 18%;
+    text-align: center;
+}
+.services h2, .portfolio h1{
+    color: #d6d6d6;
+    background-color: #ffd369;
+    font-size: 40px;
+    width: 50%;
+    margin: auto;
+    border-radius: 20px;
+    box-shadow: 1px 1px 8px #ffd369;
+}
+.services p{
+    max-width: 750px;
+    margin: auto;
+    font-weight: bold;
+    font-size: 30px;
+    line-height: 50px;
+}
+.service-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 2px solid #ffd369;
+    padding: 28px 22px;
+    height: 300px;
+    vertical-align: top;
+}
+
+.service-card h3{
+    font-size: 16px;    
+}
+.service-card p{
+    font-size: 14px;
+}
+.service-card:hover{
+    box-shadow: 1px 1px 10px grey;
+    border: 2px solid greenyellow;
+}
+.portfolio{
+    text-align: center;
+    padding: 10px;
+}
+
+.section-sub{
+   margin-top: 30px;
+   font-size: 30px;
+   font-weight: bold;
+   max-width: 750px;
+   margin: auto;
+    line-height: 50px;  
+}
+.portfolio-card{
+    display: inline-block;
+    width: 270px;
+    margin: 16px;
+    border-radius: 20px;
+    border: 2px solid #ffd369;
+    padding: 2px;
+    vertical-align: top;
+    /* height: auto;  */
+}
+.portfolio-img{
+    height: 170px;
+    background-size: cover;
+    background-position: center;
+    border-radius:20px;
+    position: relative;
+    overflow: hidden;
+}
+.portfolio-img::before{
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: inherit;
+    background-size: cover;
+    filter: blur(0);
+    transition: 0.5s;
+}
+.portfolio-img h3,.portfolio-img span{
+    position: relative;
+    z-index: 2;
+}
+.p1,.p2,.p3,.p4,.p5,.p6{
+    background-image: url(https://img.freepik.com/free-photo/abstract-flowing-neon-wave-background_53876-101942.jpg?semt=ais_hybrid&w=740&q=80);
+}
+.portfolio-card h3{
+    padding: 20px 14px 14px;
+    color: #d6d6d6;
+    font-size: 30px;
+}
+.portfolio-card :hover{
+    cursor: pointer;
+    
+}
+.portfolio-overlay{
+    position: absolute;
+    inset: 0;
+    background-color: rgba(0, 0,0, 0.50);
+    display: none;
+    justify-content: center;
+    align-items: center;
+   background-position: center;
+   border-radius: 20px;
+   background-size: cover;
+   padding-top: 50px ;
+   z-index: 3;
+}
+.portfolio-overlay a{
+    font-size: 32px;
+    color: #ffd369;
+    text-decoration: none;
+}
+.portfolio-card:hover .portfolio-overlay{
+    display: inline;
+    cursor: pointer;
+    background-color: transparent;
+}
+.portfolio-card:hover h3,.portfolio-card:hover span{
+    visibility: hidden;
+}
+.portfolio-card:hover .portfolio-img::before{
+    filter: blur(4px);
+}
